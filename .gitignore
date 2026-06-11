@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# 虚拟环境（体积大且不应上传）
+.venv/
+venv/
+env/
+
+# 环境变量 / 密钥（绝不上传）
+.env
+*.key
+
+# IDE / 工具配置
+.idea/
+.claude/
+
+# 操作系统
+Thumbs.db
+.DS_Store

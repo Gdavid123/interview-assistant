@@ -1,0 +1,14 @@
+# 系统声音(扬声器)回环录制 —— 用来抓“面试官”的声音(对方声音从你扬声器播出）
+PyAudioWPatch
+
+# 本地离线语音转文字（不联网、免费）
+faster-whisper
+
+# 语音活动检测（判断面试官什么时候说完一句话）—— 用 wheels 版避免在 Windows 上编译
+webrtcvad-wheels
+
+# 数值处理 / 重采样
+numpy
+
+# 调用 Claude 生成口语化回答
+anthropic
